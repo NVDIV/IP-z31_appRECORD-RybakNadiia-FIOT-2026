@@ -1,0 +1,1 @@
+import{a as r,f as o}from"../chunks/DmB-pnU_.js";import"../chunks/TnVrThe2.js";var t=o('<div class="paper"><h1 style="margin:0 0 10px 0">Звіти</h1> <p class="muted" style="margin:0">Оберіть лабораторну роботу зверху.</p></div>');function e(a){var p=t();r(a,p)}export{e as component};
