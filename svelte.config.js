@@ -15,7 +15,7 @@ const config = {
     adapter: adapter({ fallback: "404.html" }),
     prerender: { entries: ["*"] },
     paths: {
-      base: BASE_PATH,
+      base: '/IP-z31_appRECORD-RybakNadiia-FIOT-2026',
     },
   },
 };
